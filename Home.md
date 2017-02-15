@@ -26,9 +26,10 @@ sudo ./LCD28-show
 ```c
 sudo ./LCD32-show
 ```
-```c
 ###In case of 3.5" LCD
+```c
 sudo ./LCD35-show
+```
 ###In case of 3.97" LCD
 ```c
 sudo ./LCD397-show
@@ -53,6 +54,4 @@ sudo ./LCD7C-show
 ```c
 sudo ./LCD-hdmi
 ```
-*****************************************************************************************************************
-
 ###Wait for a moment after executing the above command, then you can use the corresponding raspberry LCD.
