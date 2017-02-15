@@ -4,9 +4,9 @@ Driver installation instruction (online installation)
 This manual is applicable to all series of Raspberry Pi LCD, Raspberry Pi board should be connected to Internet during the installation.
 *****************************************************************************************************************
 ##Step 1, Install Raspbian official image                                    
-1) Download the latest Raspbian Image from the official website: https://www.raspberrypi.org/downloads/
-2) Format TF card by SDFormatter
-3) Burn the official image into TF card by using Win32DiskImager.
+1) Download the latest Raspbian Image from the official website: https://www.raspberrypi.org/downloads/<br>
+2) Format TF card by SDFormatter<br>
+3) Burn the official image into TF card by using Win32DiskImager.<br>
 *****************************************************************************************************************
 ##Step 2, obtain the LCD driver                       
 Log onto the Raspberry Pi users system to command line (The initial user name: pi Password: raspberry)
