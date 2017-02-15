@@ -1,5 +1,6 @@
 ###The following mirrors has been added to provide a complete LCD drive, download after burn to TF card to run, do not need to add any additional drivers.
-**粗体1**#[raspbian IMAGE for 3.2inch piTFT]
+**粗体1**
+#[raspbian IMAGE for 3.2inch piTFT]
 ####File Name:3.2inch-raspbian jessie with pixel_2017-01-11.7z
 ####size:1.22GB
 ###MEGA Download Address:
