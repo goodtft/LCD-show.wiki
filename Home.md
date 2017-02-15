@@ -9,8 +9,8 @@ This manual is applicable to all series of Raspberry Pi LCD, Raspberry Pi board 
 3) Burn the official image into TF card by using Win32DiskImager.<br>
 *****************************************************************************************************************
 ##Step 2, obtain the LCD driver                       
-Log onto the Raspberry Pi users system to command line (The initial user name: pi Password: raspberry)<br>
-Get the newest driver from GitHub(Raspberry Pi LCD should be connected to internet)<br>
+1) Log onto the Raspberry Pi users system to command line (The initial user name: pi Password: raspberry)<br>
+2) Get the newest driver from GitHub(Raspberry Pi LCD should be connected to internet)<br>
 ```c
 git clone https://github.com/goodtft/LCD-show.git
 chmod -R 755 LCD-show
@@ -37,7 +37,7 @@ sudo ./LCD7B-show
 #### the corresponding execution for the use of 7.0” LCD version C 1024*600:
 sudo ./LCD7C-show
 #### the corresponding execution to switch back to Traditional HDMI display.
-Sudo ./LCD-hdmi
+sudo ./LCD-hdmi
 *****************************************************************************************************************
 
-##Wait for a moment after executing the above command, then you can use the corresponding raspberry LCD.
+###Wait for a moment after executing the above command, then you can use the corresponding raspberry LCD.
