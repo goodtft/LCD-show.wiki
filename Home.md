@@ -9,11 +9,13 @@ This manual is applicable to all series of Raspberry Pi LCD, Raspberry Pi board 
 3) Burn the official image into TF card by using Win32DiskImager.<br>
 *****************************************************************************************************************
 ##Step 2, obtain the LCD driver                       
-Log onto the Raspberry Pi users system to command line (The initial user name: pi Password: raspberry)
-Get the newest driver from GitHub(Raspberry Pi LCD should be connected to internet)
+Log onto the Raspberry Pi users system to command line (The initial user name: pi Password: raspberry)<br>
+Get the newest driver from GitHub(Raspberry Pi LCD should be connected to internet)<br>
+```c
 git clone https://github.com/goodtft/LCD-show.git
 chmod -R 755 LCD-show
 cd LCD-show/
+```
 *****************************************************************************************************************
 ##Step 3, install LCD driver                                                             
 #### the corresponding execution for the use of 2.4” LCD Raspberry Pi:
