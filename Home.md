@@ -18,38 +18,38 @@ cd LCD-show/
 ```
 *****************************************************************************************************************
 ##Step 3, According to your LCD's type, excute:
-####In case of 2.8" LCD
+###In case of 2.8" LCD
 ```c
 sudo ./LCD28-show
 ```
-####In case of 3.2" LCD
+###In case of 3.2" LCD
 ```c
 sudo ./LCD32-show
 ```
-####In case of 3.5" LCD
+```c
+###In case of 3.5" LCD
 sudo ./LCD35-show
-
-####In case of 3.97" LCD
+###In case of 3.97" LCD
 ```c
 sudo ./LCD397-show
 ```
-####In case of 4.3" LCD
+###In case of 4.3" LCD
 ```c
 sudo ./LCD43-show
 ```
-####In case of 5" LCD
+###In case of 5" LCD
 ```c
 sudo ./LCD5-show
 ```
-####In case of 7inch(B)-800X480 RPI LCD
+###In case of 7inch(B)-800X480 RPI LCD
 ```c
 sudo ./LCD7B-show
 ```
-In case of 7inch(C)-1024X600 RPI LCD
+###In case of 7inch(C)-1024X600 RPI LCD
 ```c
 sudo ./LCD7C-show
 ```
-####If you need to switch back to the traditional HDMI display
+###If you need to switch back to the traditional HDMI display
 ```c
 sudo ./LCD-hdmi
 ```
